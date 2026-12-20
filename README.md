@@ -31,7 +31,7 @@ briefready/
 ## Run
 
 ```cmd
-cd /d C:\Users\hp\briefready
+cd C:\Users\hp\briefready
 py -3.12 -m http.server 8000
 ```
 

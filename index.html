@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PortalTab</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-portal="none">
+<canvas id="stage"></canvas>
+<div class="portal portal-left" id="portalLeft"></div>
+<div class="portal portal-right" id="portalRight"></div>
+<aside id="hud">
+  <h1>PORTALTAB <small>Script Wars 2026</small></h1>
+  <dl>
+    <dt>Window</dt><dd id="hId" title="">-</dd>
+    <dt>Link</dt><dd id="hLink">-</dd>
+    <dt>Peer</dt><dd id="hPeer">-</dd>
+    <dt>Role</dt><dd id="hRole">UNPAIRED</dd>
+    <dt>Portal</dt><dd id="hPortal">-</dd>
+    <dt>Ball</dt><dd id="hBall">-</dd>
+    <dt>State</dt><dd id="hState">IDLE</dd>
+    <dt>Event</dt><dd id="hEvent">-</dd>
+  </dl>
+  <button id="spawn" type="button">Reset / Spawn Ball</button>
+  <p class="help">Press on the ball, drag, release to flick. Place two windows side by side with the same top edge; the shared edge glows when linked.</p>
+</aside>
+<script src="app.js"></script>
+</body>
+</html>
